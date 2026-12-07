@@ -75,6 +75,4 @@ app.listen(PORT, () => {
   console.log(`Servidor está rodando na porta ${PORT}`);
 });
 
-// login: andrecerqueirasilva_db_user
-// senha: GmVKyR622xuva4lm
-// IP: 189.37.70.229/32
+
