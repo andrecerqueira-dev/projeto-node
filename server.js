@@ -7,7 +7,9 @@ app.get("/", (req, res) => {
   res.send("API Cadastro de Usuários funcionando!");
 });
 app.use(express.json());
-app.use(cors());
+app.use(cors({
+  origin:"https://andrecerqueira-dev.github.oi"
+}));
 
 const prisma = new PrismaClient();
 
