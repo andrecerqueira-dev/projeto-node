@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
 });
 app.use(express.json());
 app.use(cors({
-  origin:"https://andrecerqueira-dev.github.oi"
+  origin:"https://andrecerqueira-dev.github.io"
 }));
 
 const prisma = new PrismaClient();
